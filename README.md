@@ -30,8 +30,8 @@ I am a bioinformatics postgraduate who builds reproducible workflows for sequenc
 
 ## Education
 
--**M.Sc. Bioinformatics**, Bharati Vidyapeeth University, Pune, India
--**Bsc. Biotechnology**, St. Aloysious collage, Jabalpur, India
+**M.Sc. Bioinformatics**, Bharati Vidyapeeth University, Pune, India<br>
+**Bsc. Biotechnology**, St. Aloysious collage, Jabalpur, India
 
 ---
 
