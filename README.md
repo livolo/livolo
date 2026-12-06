@@ -20,30 +20,24 @@
 
 ## About
 
-I am a bioinformatics postgraduate who builds reproducible workflows for sequencing data and turns the results into biologically meaningful insight. My work spans NGS pipeline development, microbiome analysis, and transcriptomics, with a background in molecular docking and cancer transcriptomics.
+I am a bioinformatics postgraduate who builds reproducible workflows for sequencing data and turns the results into biologically meaningful insight. My work spans NGS pipeline development, microbiome analysis, and transcriptomics, with a background in cancer genomics and transcriptomics.
 
 ---
 
-## Education
-
-**M.Sc. Bioinformatics**, Bharati Vidyapeeth University, Pune, India
-
----
 
 ## Technical Toolkit
 
 | Domain | Tools |
 |:--|:--|
 | **Programming and scripting** | Python, R, Bash, Linux |
-| **Workflow development** | Nextflow, Snakemake, Docker, Git, GitHub |
-| **Bioinformatics** | QIIME 2, Kraken2, FastQC, BWA-MEM2, Samtools, DADA2 |
-| **Analysis and visualization** | NumPy, pandas, Matplotlib, RStudio |
+| **Workflow development** | Nextflow, Snakemake, Singularity, Git |
+| **Bioinformatics** | QIIME 2, Kraken2, FastQC, BWA-MEM2, Samtools, DADA2, QTL |
 
 ---
 
 ## Research Interests
 
-Amplicon Metagenomics &nbsp;·&nbsp; Shotgun Metagenomics &nbsp;·&nbsp; QTL-seq &nbsp;·&nbsp; WGS &nbsp;·&nbsp; RNA-seq &nbsp;·&nbsp; Cancer Transcriptomics &nbsp;·&nbsp; Molecular Docking
+Amplicon Metagenomics &nbsp;·&nbsp; Shotgun Metagenomics &nbsp;·&nbsp; QTL-seq &nbsp;·&nbsp; WGS &nbsp;·&nbsp; RNA-seq &nbsp;·&nbsp; Cancer Transcriptomics &nbsp;·&nbsp; 
 
 ---
 
