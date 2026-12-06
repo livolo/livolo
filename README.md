@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" height="120" alt=""/>
+  <img src="./assets/banner.svg" width="100%" height="80" alt=""/>
 </p>
 
 <h1 align="center">Kirti Vishwakarma</h1>
