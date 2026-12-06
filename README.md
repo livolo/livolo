@@ -37,7 +37,7 @@ I am a bioinformatics postgraduate who builds reproducible workflows for sequenc
 
 ## Research Interests
 
-Amplicon Metagenomics &nbsp;·&nbsp; Shotgun Metagenomics &nbsp;·&nbsp; QTL-seq &nbsp;·&nbsp; WGS &nbsp;·&nbsp; RNA-seq &nbsp;·&nbsp; Cancer Transcriptomics &nbsp;·&nbsp; 
+Amplicon Metagenomics &nbsp;·&nbsp; Shotgun Metagenomics &nbsp;·&nbsp; WGS &nbsp;·&nbsp; WES &nbsp;·&nbsp; Cancer Transcriptomics and Genomics &nbsp;·&nbsp; Medical Imaging
 
 ---
 
@@ -51,4 +51,3 @@ Amplicon Metagenomics &nbsp;·&nbsp; Shotgun Metagenomics &nbsp;·&nbsp; QTL-seq
 | **[Breast Cancer Classification](https://github.com/livolo/REPO-NAME)** | Deep learning-based computer-aided diagnosis for mammography classification and tumor localization. |
 
 ---
-
