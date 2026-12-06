@@ -58,9 +58,3 @@ Amplicon Metagenomics &nbsp;·&nbsp; Shotgun Metagenomics &nbsp;·&nbsp; QTL-seq
 
 ---
 
-## GitHub Activity
-
-<p align="center">
-  <img height="165" src="./profile-summary-card-output/default/0-profile-details.svg" alt="Profile details"/>
-  <img height="165" src="./profile-summary-card-output/default/2-most-commit-language.svg" alt="Most used languages"/>
-</p>
